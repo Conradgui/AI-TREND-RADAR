@@ -1,0 +1,1722 @@
+{
+  "generatedAt": "2026-11-30 07:48",
+  "date": "2026-11-30",
+  "candidates": [
+    {
+      "title": "Writing effective tools for AI agents",
+      "summary": "01 What is a tool? Writing effective tools for agents — with agents 01 What is a tool? 02 How to write tools 03 Principles for writing effective tools 04 Looking ahead Published Sep 11, 2025 Team Engineering Topics Tool use Agents Model Context Protocol Claude Code Context engineering Measurement and mitigation See more... Related articles Engineering Jan 9, 2026 Demystifying evals for AI agents View more The Model Context Protocol (MCP) can empower LLM agents with potentially hundreds of tools to solve real-world tasks. But how do we make those tools maximally effective? In this post, we describe our most effective techniques for improving performance in a variety of agentic AI systems 1 . We begin by covering how you can: Build and test prototypes of your tools Create and run comprehensive evaluations of your tools with agents Collaborate with agents like Claude Code to automatically increase the performance of your tools We conclude with key principles for writing high-quality tools we’ve identified along the way: Choosing the right tools to implement (and not to implement) Namespacing tools to define clear boundaries in functionality Returning meaningful context from tools back to agents Optimizing tool responses for token efficiency Prompt-engineering tool descriptions and specs Building an evaluation allows you to systematically measure the performance of your tools. You can use Claude Code to automatically optimize your tools against this evaluation. What is a tool? In",
+      "recommendedTopic": "Writing effective tools for AI agents 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "source": "Anthropic (Claude)",
+      "category": "模型与技术突破",
+      "score": 93,
+      "action": "深挖",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "值得优先深挖：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Anthropic (Claude)。",
+      "evidence": [
+        "来源：Anthropic (Claude)",
+        "发布时间：2026-11-29",
+        "关键词：anthropic, research"
+      ],
+      "breakdown": {
+        "commercialImpact": 35,
+        "heat": 30,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "HN discussion by bifftastic",
+      "recommendedTopic": "Anthropic has made a major breakthrough in theoretical cryptanalysis 为什么值得关注？（大厂动作、商业化路径与竞争格局）",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "category": "标杆企业动向、商业格局与投融资",
+      "score": 87,
+      "action": "深挖",
+      "angle": "适合从大厂动作、商业化路径和竞争格局角度切入",
+      "reason": "值得优先深挖：适合从大厂动作、商业化路径和竞争格局角度切入，来源：Hacker News。",
+      "evidence": [
+        "来源：Hacker News",
+        "热度信号：397 / 351",
+        "发布时间：2026-11-29",
+        "关键词：community, discussion"
+      ],
+      "breakdown": {
+        "commercialImpact": 29,
+        "heat": 30,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "community",
+        "discussion"
+      ]
+    },
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "summary": "HN discussion by nettlin",
+      "recommendedTopic": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\" 为什么值得关注？（大厂动作、商业化路径与竞争格局）",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News",
+      "category": "标杆企业动向、商业格局与投融资",
+      "score": 81,
+      "action": "深挖",
+      "angle": "适合从大厂动作、商业化路径和竞争格局角度切入",
+      "reason": "值得优先深挖：适合从大厂动作、商业化路径和竞争格局角度切入，来源：Hacker News。",
+      "evidence": [
+        "来源：Hacker News",
+        "热度信号：287 / 188",
+        "发布时间：2026-11-29",
+        "关键词：community, discussion"
+      ],
+      "breakdown": {
+        "commercialImpact": 29,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "community",
+        "discussion"
+      ]
+    },
+    {
+      "title": "overads.io",
+      "summary": "Marketing and GTM that run while you sleep",
+      "recommendedTopic": "overads.io 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://www.producthunt.com/r/RYHZG45LWOJYSW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "AI 产品与用户入口",
+      "score": 80,
+      "action": "深挖",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "值得优先深挖：适合从用户入口、使用场景和产品体验角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：332 / 44",
+        "发布时间：2026-11-28",
+        "关键词：Productivity, Marketing, Artificial Intelligence"
+      ],
+      "breakdown": {
+        "commercialImpact": 26,
+        "heat": 30,
+        "freshness": 16,
+        "writability": 8
+      },
+      "tags": [
+        "Productivity",
+        "Marketing",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "title": "RetainIQ",
+      "summary": "Know which customers need attention, why & what to do next",
+      "recommendedTopic": "RetainIQ 为什么值得关注？（行业场景、落地成本与业务价值）",
+      "url": "https://www.producthunt.com/r/4EFEO3FCBSLOOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "企业落地与行业应用",
+      "score": 79,
+      "action": "入池",
+      "angle": "适合从行业场景、落地成本和业务价值角度切入",
+      "reason": "适合进入今日选题池：适合从行业场景、落地成本和业务价值角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：324 / 43",
+        "发布时间：2026-11-28",
+        "关键词：Customer Success, SaaS, Artificial Intelligence"
+      ],
+      "breakdown": {
+        "commercialImpact": 27,
+        "heat": 30,
+        "freshness": 16,
+        "writability": 6
+      },
+      "tags": [
+        "Customer Success",
+        "SaaS",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "HN discussion by nhatcher",
+      "recommendedTopic": "Claude and I found a dwarf planet candidate 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "category": "AI 产品与用户入口",
+      "score": 75,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：Hacker News。",
+      "evidence": [
+        "来源：Hacker News",
+        "热度信号：316 / 132",
+        "发布时间：2026-11-29",
+        "关键词：community, discussion"
+      ],
+      "breakdown": {
+        "commercialImpact": 21,
+        "heat": 26,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "community",
+        "discussion"
+      ]
+    },
+    {
+      "title": "Dex Telemetry",
+      "summary": "Open-source Datadog for analytics",
+      "recommendedTopic": "Dex Telemetry 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://www.producthunt.com/r/FPBVRLJH6IWLIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "AI 产品与用户入口",
+      "score": 74,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：189 / 35",
+        "发布时间：2026-11-28",
+        "关键词：Developer Tools, Artificial Intelligence, GitHub, Data & Analytics"
+      ],
+      "breakdown": {
+        "commercialImpact": 26,
+        "heat": 24,
+        "freshness": 16,
+        "writability": 8
+      },
+      "tags": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "title": "GrayPass",
+      "summary": "Verify who’s in control before agents make sensitive actions",
+      "recommendedTopic": "GrayPass 为什么值得关注？（政策变化、信任风险与安全治理）",
+      "url": "https://www.producthunt.com/r/BS7X47QRXB3HLY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "政策监管、社会影响与 AI 安全",
+      "score": 69,
+      "action": "入池",
+      "angle": "适合从政策变化、信任风险和安全治理角度切入",
+      "reason": "适合进入今日选题池：适合从政策变化、信任风险和安全治理角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：214 / 22",
+        "发布时间：2026-11-28",
+        "关键词：Privacy, Artificial Intelligence, Security"
+      ],
+      "breakdown": {
+        "commercialImpact": 20,
+        "heat": 27,
+        "freshness": 16,
+        "writability": 6
+      },
+      "tags": [
+        "Privacy",
+        "Artificial Intelligence",
+        "Security"
+      ]
+    },
+    {
+      "title": "Superrelay",
+      "summary": "One inbox for every app you ship, never priced per ticket",
+      "recommendedTopic": "Superrelay 为什么值得关注？（行业场景、落地成本与业务价值）",
+      "url": "https://www.producthunt.com/r/WBQVIF6V7W3QYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "企业落地与行业应用",
+      "score": 69,
+      "action": "入池",
+      "angle": "适合从行业场景、落地成本和业务价值角度切入",
+      "reason": "适合进入今日选题池：适合从行业场景、落地成本和业务价值角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：157 / 16",
+        "发布时间：2026-11-28",
+        "关键词：Customer Success, SaaS, Artificial Intelligence"
+      ],
+      "breakdown": {
+        "commercialImpact": 27,
+        "heat": 20,
+        "freshness": 16,
+        "writability": 6
+      },
+      "tags": [
+        "Customer Success",
+        "SaaS",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "recommendedTopic": "firecrawl/firecrawl 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Search:llm",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:llm。",
+      "evidence": [
+        "来源：GitHub Search:llm",
+        "热度信号：213212",
+        "发布时间：2026-11-30",
+        "关键词：TypeScript, llm"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "TypeScript",
+        "llm"
+      ]
+    },
+    {
+      "title": "thedotmack/claude-mem",
+      "summary": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "recommendedTopic": "thedotmack/claude-mem 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "source": "GitHub Search:rag",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:rag。",
+      "evidence": [
+        "来源：GitHub Search:rag",
+        "热度信号：120718",
+        "发布时间：2026-11-30",
+        "关键词：TypeScript, rag"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "TypeScript",
+        "rag"
+      ]
+    },
+    {
+      "title": "infiniflow/ragflow",
+      "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "recommendedTopic": "infiniflow/ragflow 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source": "GitHub Search:rag",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:rag。",
+      "evidence": [
+        "来源：GitHub Search:rag",
+        "热度信号：94925",
+        "发布时间：2026-11-30",
+        "关键词：Go, rag"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Go",
+        "rag"
+      ]
+    },
+    {
+      "title": "unclecode/crawl4ai",
+      "summary": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+      "recommendedTopic": "unclecode/crawl4ai 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "source": "GitHub Search:rag",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:rag。",
+      "evidence": [
+        "来源：GitHub Search:rag",
+        "热度信号：88154",
+        "发布时间：2026-11-30",
+        "关键词：Python, rag"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "rag"
+      ]
+    },
+    {
+      "title": "headroomlabs-ai/headroom",
+      "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "recommendedTopic": "headroomlabs-ai/headroom 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub Search:rag",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:rag。",
+      "evidence": [
+        "来源：GitHub Search:rag",
+        "热度信号：81174",
+        "发布时间：2026-11-29",
+        "关键词：Python, rag"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "rag"
+      ]
+    },
+    {
+      "title": "career-ops-hq/career-ops",
+      "summary": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "recommendedTopic": "career-ops-hq/career-ops 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "source": "GitHub Search:ai-agent",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:ai-agent。",
+      "evidence": [
+        "来源：GitHub Search:ai-agent",
+        "热度信号：85594",
+        "发布时间：2026-11-30",
+        "关键词：JavaScript, ai-agent"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "JavaScript",
+        "ai-agent"
+      ]
+    },
+    {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "recommendedTopic": "ZhuLinsen/daily_stock_analysis 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "source": "GitHub Search:ai-agent",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:ai-agent。",
+      "evidence": [
+        "来源：GitHub Search:ai-agent",
+        "热度信号：75408",
+        "发布时间：2026-11-29",
+        "关键词：Python, ai-agent"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "ai-agent"
+      ]
+    },
+    {
+      "title": "Significant-Gravitas/AutoGPT",
+      "summary": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "recommendedTopic": "Significant-Gravitas/AutoGPT 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "source": "GitHub Search:llm",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:llm。",
+      "evidence": [
+        "来源：GitHub Search:llm",
+        "热度信号：188230",
+        "发布时间：2026-11-30",
+        "关键词：Python, llm"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "llm"
+      ]
+    },
+    {
+      "title": "JuliusBrussee/caveman",
+      "summary": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "recommendedTopic": "JuliusBrussee/caveman 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "source": "GitHub Search:llm",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:llm。",
+      "evidence": [
+        "来源：GitHub Search:llm",
+        "热度信号：123767",
+        "发布时间：2026-11-30",
+        "关键词：Go, llm"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Go",
+        "llm"
+      ]
+    },
+    {
+      "title": "ultralytics/ultralytics",
+      "summary": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
+      "recommendedTopic": "ultralytics/ultralytics 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/ultralytics/ultralytics",
+      "source": "GitHub Search:ml",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:ml。",
+      "evidence": [
+        "来源：GitHub Search:ml",
+        "热度信号：63863",
+        "发布时间：2026-11-30",
+        "关键词：Python, ml"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 24,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "ml"
+      ]
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "summary": "HN discussion by hvp1621",
+      "recommendedTopic": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "category": "AI 产品与用户入口",
+      "score": 68,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：Hacker News。",
+      "evidence": [
+        "来源：Hacker News",
+        "热度信号：225 / 72",
+        "发布时间：2026-11-29",
+        "关键词：community, discussion"
+      ],
+      "breakdown": {
+        "commercialImpact": 21,
+        "heat": 19,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "community",
+        "discussion"
+      ]
+    },
+    {
+      "title": "milvus-io/milvus",
+      "summary": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "recommendedTopic": "milvus-io/milvus 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/milvus-io/milvus",
+      "source": "GitHub Search:rag",
+      "category": "AI 产品与用户入口",
+      "score": 67,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:rag。",
+      "evidence": [
+        "来源：GitHub Search:rag",
+        "热度信号：46760",
+        "发布时间：2026-11-30",
+        "关键词：Go, rag"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 23,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Go",
+        "rag"
+      ]
+    },
+    {
+      "title": "CopilotKit/CopilotKit",
+      "summary": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
+      "recommendedTopic": "CopilotKit/CopilotKit 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "source": "GitHub Search:ai-agent",
+      "category": "AI 产品与用户入口",
+      "score": 67,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:ai-agent。",
+      "evidence": [
+        "来源：GitHub Search:ai-agent",
+        "热度信号：39057",
+        "发布时间：2026-11-30",
+        "关键词：TypeScript, ai-agent"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 23,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "TypeScript",
+        "ai-agent"
+      ]
+    },
+    {
+      "title": "agentscope-ai/QwenPaw",
+      "summary": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+      "recommendedTopic": "agentscope-ai/QwenPaw 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/agentscope-ai/QwenPaw",
+      "source": "GitHub Search:ai-agent",
+      "category": "AI 产品与用户入口",
+      "score": 67,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:ai-agent。",
+      "evidence": [
+        "来源：GitHub Search:ai-agent",
+        "热度信号：38331",
+        "发布时间：2026-11-30",
+        "关键词：Python, ai-agent"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 23,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "ai-agent"
+      ]
+    },
+    {
+      "title": "paperless-ngx/paperless-ngx",
+      "summary": "A community-supported supercharged document management system: scan, index and archive all your documents",
+      "recommendedTopic": "paperless-ngx/paperless-ngx 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "source": "GitHub Search:ml",
+      "category": "AI 产品与用户入口",
+      "score": 67,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:ml。",
+      "evidence": [
+        "来源：GitHub Search:ml",
+        "热度信号：48810",
+        "发布时间：2026-11-30",
+        "关键词：Python, ml"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 23,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "ml"
+      ]
+    },
+    {
+      "title": "volcengine/OpenViking",
+      "summary": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "recommendedTopic": "volcengine/OpenViking 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/volcengine/OpenViking",
+      "source": "GitHub Search:vector-db",
+      "category": "AI 产品与用户入口",
+      "score": 67,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:vector-db。",
+      "evidence": [
+        "来源：GitHub Search:vector-db",
+        "热度信号：43044",
+        "发布时间：2026-11-30",
+        "关键词：Python, vector-db"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 23,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Python",
+        "vector-db"
+      ]
+    },
+    {
+      "title": "qdrant/qdrant",
+      "summary": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+      "recommendedTopic": "qdrant/qdrant 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://github.com/qdrant/qdrant",
+      "source": "GitHub Search:vector-db",
+      "category": "AI 产品与用户入口",
+      "score": 67,
+      "action": "入池",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合进入今日选题池：适合从用户入口、使用场景和产品体验角度切入，来源：GitHub Search:vector-db。",
+      "evidence": [
+        "来源：GitHub Search:vector-db",
+        "热度信号：35772",
+        "发布时间：2026-11-30",
+        "关键词：Rust, vector-db"
+      ],
+      "breakdown": {
+        "commercialImpact": 14,
+        "heat": 23,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "Rust",
+        "vector-db"
+      ]
+    },
+    {
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "summary": "image-to-image model by kandinskylab",
+      "recommendedTopic": "kandinskylab/Kandinsky-ImageSR-2.0 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 64,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：433 / 1744",
+        "发布时间：2026-11-29",
+        "关键词：image-to-image, diffusers, safetensors, super-resolution, image-super-resolution"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 20,
+        "writability": 6
+      },
+      "tags": [
+        "image-to-image",
+        "diffusers",
+        "safetensors",
+        "super-resolution",
+        "image-super-resolution",
+        "kandinsky",
+        "image-to-image",
+        "license:mit",
+        "diffusers:KandinskyImageSRPipeline",
+        "region:us"
+      ]
+    },
+    {
+      "title": "NOVA",
+      "summary": "Development to deployment, and everything after.",
+      "recommendedTopic": "NOVA 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://www.producthunt.com/r/N6FCJPUJDB622K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "AI 产品与用户入口",
+      "score": 63,
+      "action": "观察",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合作为观察项：适合从用户入口、使用场景和产品体验角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：107 / 16",
+        "发布时间：2026-11-28",
+        "关键词：Productivity, Artificial Intelligence, Vibe coding"
+      ],
+      "breakdown": {
+        "commercialImpact": 26,
+        "heat": 13,
+        "freshness": 16,
+        "writability": 8
+      },
+      "tags": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Vibe coding"
+      ]
+    },
+    {
+      "title": "Microsoft-Decision-1.1",
+      "summary": "Microsoft's decision model: calibrated, 2x faster, now GA",
+      "recommendedTopic": "Microsoft-Decision-1.1 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://www.producthunt.com/r/YEWZN5YVVC4TP3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "模型与技术突破",
+      "score": 62,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：122 / 3",
+        "发布时间：2026-11-28",
+        "关键词：Artificial Intelligence"
+      ],
+      "breakdown": {
+        "commercialImpact": 25,
+        "heat": 15,
+        "freshness": 16,
+        "writability": 6
+      },
+      "tags": [
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "title": "airoom",
+      "summary": "An open-source control room for your Claude Code agents",
+      "recommendedTopic": "airoom 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://www.producthunt.com/r/ASUVJX6QD7F2DL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "AI 产品与用户入口",
+      "score": 62,
+      "action": "观察",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合作为观察项：适合从用户入口、使用场景和产品体验角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：97 / 12",
+        "发布时间：2026-11-28",
+        "关键词：Open Source, Developer Tools, Artificial Intelligence, GitHub"
+      ],
+      "breakdown": {
+        "commercialImpact": 26,
+        "heat": 12,
+        "freshness": 16,
+        "writability": 8
+      },
+      "tags": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ]
+    },
+    {
+      "title": "OpenCrawl",
+      "summary": "Multiplayer for your coding agents",
+      "recommendedTopic": "OpenCrawl 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://www.producthunt.com/r/NB6DHZKW6WRLRR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "AI 产品与用户入口",
+      "score": 61,
+      "action": "观察",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合作为观察项：适合从用户入口、使用场景和产品体验角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：85 / 8",
+        "发布时间：2026-11-28",
+        "关键词：Open Source, Developer Tools, Artificial Intelligence, GitHub"
+      ],
+      "breakdown": {
+        "commercialImpact": 26,
+        "heat": 11,
+        "freshness": 16,
+        "writability": 8
+      },
+      "tags": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ]
+    },
+    {
+      "title": "Stacktrace",
+      "summary": "Real-time steering and guardrails for AI agents",
+      "recommendedTopic": "Stacktrace 为什么值得关注？（用户入口、使用场景与产品体验）",
+      "url": "https://www.producthunt.com/r/R2NG4M3Z5CE76K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Trend+Radar+%28ID%3A+285539%29",
+      "source": "Product Hunt",
+      "category": "AI 产品与用户入口",
+      "score": 61,
+      "action": "观察",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合作为观察项：适合从用户入口、使用场景和产品体验角度切入，来源：Product Hunt。",
+      "evidence": [
+        "来源：Product Hunt",
+        "热度信号：84 / 12",
+        "发布时间：2026-11-28",
+        "关键词：Developer Tools, Artificial Intelligence"
+      ],
+      "breakdown": {
+        "commercialImpact": 26,
+        "heat": 11,
+        "freshness": 16,
+        "writability": 8
+      },
+      "tags": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "summary": "image-text-to-text model by AtomicChat",
+      "recommendedTopic": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 60,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：1173 / 1470331",
+        "发布时间：2026-11-29",
+        "关键词：image-text-to-text, gguf, llama.cpp, inkling2, uncensored"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 16,
+        "writability": 6
+      },
+      "tags": [
+        "image-text-to-text",
+        "gguf",
+        "llama.cpp",
+        "inkling2",
+        "uncensored",
+        "lora",
+        "image-text-to-text",
+        "base_model:thinkingmachines/Inkling-2-Mini",
+        "base_model:adapter:thinkingmachines/Inkling-2-Mini",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix",
+        "conversational"
+      ]
+    },
+    {
+      "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
+      "summary": "Anthropic 上市不到一周，Dario 陷入舆论漩涡。",
+      "recommendedTopic": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类值得关注的三个信号（大厂动作、商业化路径与竞争格局）",
+      "url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI",
+      "source": "InfoQ 中国",
+      "category": "标杆企业动向、商业格局与投融资",
+      "score": 60,
+      "action": "观察",
+      "angle": "适合从大厂动作、商业化路径和竞争格局角度切入",
+      "reason": "适合作为观察项：适合从大厂动作、商业化路径和竞争格局角度切入，来源：InfoQ 中国。",
+      "evidence": [
+        "来源：InfoQ 中国",
+        "发布时间：+058876-01",
+        "关键词：infoq-cn, 生成式 AI"
+      ],
+      "breakdown": {
+        "commercialImpact": 32,
+        "heat": 0,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "infoq-cn",
+        "生成式 AI"
+      ]
+    },
+    {
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "text-generation model by prism-ml",
+      "recommendedTopic": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 59,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：895 / 554366",
+        "发布时间：2026-11-24",
+        "关键词：text-generation, llama.cpp, gguf, ternary, 2-bit"
+      ],
+      "breakdown": {
+        "commercialImpact": 13,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "text-generation",
+        "llama.cpp",
+        "gguf",
+        "ternary",
+        "2-bit",
+        "llama-cpp",
+        "cuda",
+        "metal",
+        "on-device",
+        "hybrid-attention",
+        "agentic",
+        "tool-calling",
+        "speculative-decoding",
+        "mtp",
+        "prismml",
+        "bonsai",
+        "text-generation",
+        "base_model:Qwen/Qwen3.8-27B",
+        "base_model:quantized:Qwen/Qwen3.8-27B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ]
+    },
+    {
+      "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "summary": "text-to-image model by nvidia",
+      "recommendedTopic": "nvidia/Nemotron-Labs-Image-30B-A3B 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 59,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：455 / 2331",
+        "发布时间：2026-11-25",
+        "关键词：text-to-image, transformers, safetensors, nemotron_h, text-generation"
+      ],
+      "breakdown": {
+        "commercialImpact": 13,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "text-to-image",
+        "transformers",
+        "safetensors",
+        "nemotron_h",
+        "text-generation",
+        "nvidia",
+        "nemotron",
+        "image-generation",
+        "nvidia-license",
+        "text-to-image",
+        "custom_code",
+        "arxiv:2610.38095",
+        "arxiv:2606.15007",
+        "arxiv:2606.02800",
+        "arxiv:2503.15558",
+        "arxiv:2611.31358",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ]
+    },
+    {
+      "title": "I Want to Become a Google Developer Expert. Here's My Plan.",
+      "summary": "Hi dev.to! I'm Sergi Olives, a problem solver who uses software development to make the world a bit...",
+      "recommendedTopic": "I Want to Become a Google Developer Expert. Here's My Plan. 为什么值得关注？（大厂动作、商业化路径与竞争格局）",
+      "url": "https://dev.to/gdg/i-want-to-become-a-google-developer-expert-heres-my-plan-43e4",
+      "source": "Dev.to",
+      "category": "标杆企业动向、商业格局与投融资",
+      "score": 59,
+      "action": "观察",
+      "angle": "适合从大厂动作、商业化路径和竞争格局角度切入",
+      "reason": "适合作为观察项：适合从大厂动作、商业化路径和竞争格局角度切入，来源：Dev.to。",
+      "evidence": [
+        "来源：Dev.to",
+        "热度信号：3 / 3",
+        "发布时间：2026-11-29",
+        "关键词：devto, webdev, ai, community, career"
+      ],
+      "breakdown": {
+        "commercialImpact": 29,
+        "heat": 0,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "devto",
+        "webdev",
+        "ai",
+        "community",
+        "career"
+      ]
+    },
+    {
+      "title": "How I Earned My First Microsoft AI Credential in My First Year of AIML (No Paid Courses Needed",
+      "summary": "Starting your first year in Artificial Intelligence and Machine Learning (AIML) can feel...",
+      "recommendedTopic": "How I Earned My First Microsoft AI Credential in My First Year of AIML (No Paid Courses Needed 为什么值得关注？（大厂动作、商业化路径与竞争格局）",
+      "url": "https://dev.to/anushragavdev/how-i-earned-my-first-microsoft-ai-credential-in-my-first-year-of-aiml-no-paid-courses-needed-32hn",
+      "source": "Dev.to",
+      "category": "标杆企业动向、商业格局与投融资",
+      "score": 59,
+      "action": "观察",
+      "angle": "适合从大厂动作、商业化路径和竞争格局角度切入",
+      "reason": "适合作为观察项：适合从大厂动作、商业化路径和竞争格局角度切入，来源：Dev.to。",
+      "evidence": [
+        "来源：Dev.to",
+        "热度信号：2 / 0",
+        "发布时间：2026-11-29",
+        "关键词：devto, ai, productivity, beginners, machinelearning"
+      ],
+      "breakdown": {
+        "commercialImpact": 29,
+        "heat": 0,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "devto",
+        "ai",
+        "productivity",
+        "beginners",
+        "machinelearning"
+      ]
+    },
+    {
+      "title": "线上突发大面积白屏，排查一天后，我发现是 `JSON.parse` 背了锅",
+      "summary": "那是一个周五的下午，阳光明媚，我正准备提交最后一行代码去享受周末。 突然，测试在群里连发三个炸弹表情，紧接着是整个前端组 @ 全员：“线上后台炸了！大面积白屏，用户连登录页都进不去！” 我手一抖，差点",
+      "recommendedTopic": "线上突发大面积白屏，排查一天后，我发现是 `JSON.parse` 背了锅值得关注的三个信号（用户入口、使用场景与产品体验）",
+      "url": "https://juejin.cn/post/7711915889649647659",
+      "source": "掘金",
+      "category": "AI 产品与用户入口",
+      "score": 58,
+      "action": "观察",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合作为观察项：适合从用户入口、使用场景和产品体验角度切入，来源：掘金。",
+      "evidence": [
+        "来源：掘金",
+        "热度信号：9 / 1076",
+        "发布时间：2026-11-30",
+        "关键词：juejin, 前端"
+      ],
+      "breakdown": {
+        "commercialImpact": 16,
+        "heat": 12,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "juejin",
+        "前端"
+      ]
+    },
+    {
+      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
+      "summary": "HN discussion by extasetoi12",
+      "recommendedTopic": "Microsoft warns of AI 'attack factories' as flaws surge 9x 为什么值得关注？（大厂动作、商业化路径与竞争格局）",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
+      "source": "Hacker News",
+      "category": "标杆企业动向、商业格局与投融资",
+      "score": 57,
+      "action": "观察",
+      "angle": "适合从大厂动作、商业化路径和竞争格局角度切入",
+      "reason": "适合作为观察项：适合从大厂动作、商业化路径和竞争格局角度切入，来源：Hacker News。",
+      "evidence": [
+        "来源：Hacker News",
+        "热度信号：5 / 0",
+        "发布时间：2026-11-29",
+        "关键词：community, discussion"
+      ],
+      "breakdown": {
+        "commercialImpact": 29,
+        "heat": 0,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "community",
+        "discussion"
+      ]
+    },
+    {
+      "title": "# Designing an Agentic AI Architecture for Enterprise Application Modernization",
+      "summary": "Designing an Agentic AI Architecture for Enterprise Application Modernization           ...",
+      "recommendedTopic": "# Designing an Agentic AI Architecture for Enterprise Application Modernization 为什么值得关注？（行业场景、落地成本与业务价值）",
+      "url": "https://dev.to/kiranrongali/-designing-an-agentic-ai-architecture-for-enterprise-application-modernization-4km5",
+      "source": "Dev.to",
+      "category": "企业落地与行业应用",
+      "score": 57,
+      "action": "观察",
+      "angle": "适合从行业场景、落地成本和业务价值角度切入",
+      "reason": "适合作为观察项：适合从行业场景、落地成本和业务价值角度切入，来源：Dev.to。",
+      "evidence": [
+        "来源：Dev.to",
+        "热度信号：5 / 0",
+        "发布时间：2026-11-30",
+        "关键词：devto, ai, architecture, llm, agents"
+      ],
+      "breakdown": {
+        "commercialImpact": 29,
+        "heat": 0,
+        "freshness": 20,
+        "writability": 8
+      },
+      "tags": [
+        "devto",
+        "ai",
+        "architecture",
+        "llm",
+        "agents"
+      ]
+    },
+    {
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "summary": "image-text-to-text model by thinkingmachines",
+      "recommendedTopic": "thinkingmachines/Inkling-2-Mini 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：6805 / 211843",
+        "发布时间：2026-11-24",
+        "关键词：image-text-to-text, transformers, safetensors, inkling2_loop, image-text-to-text"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "image-text-to-text",
+        "transformers",
+        "safetensors",
+        "inkling2_loop",
+        "image-text-to-text",
+        "conversational",
+        "moe",
+        "license:apache-2.0",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "modelopt",
+        "region:us"
+      ]
+    },
+    {
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "summary": "image-text-to-text model by unsloth",
+      "recommendedTopic": "unsloth/Inkling-2-Mini-GGUF 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：1761 / 3926671",
+        "发布时间：2026-11-23",
+        "关键词：image-text-to-text, gguf, conversational, image-text-to-text, moe"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "image-text-to-text",
+        "gguf",
+        "conversational",
+        "image-text-to-text",
+        "moe",
+        "unsloth",
+        "base_model:thinkingmachines/Inkling-2-Mini",
+        "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix"
+      ]
+    },
+    {
+      "title": "Lightricks/LTX-2.5",
+      "summary": "image-to-video model by Lightricks",
+      "recommendedTopic": "Lightricks/LTX-2.5 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：14000 / 3063511",
+        "发布时间：2026-11-26",
+        "关键词：image-to-video, diffusion-single-file, image-to-video, text-to-video, video-to-video"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "image-to-video",
+        "diffusion-single-file",
+        "image-to-video",
+        "text-to-video",
+        "video-to-video",
+        "image-text-to-video",
+        "audio-to-video",
+        "text-to-audio",
+        "video-to-audio",
+        "audio-to-audio",
+        "text-to-audio-video",
+        "image-to-audio-video",
+        "image-text-to-audio-video",
+        "ltx-video",
+        "lightricks",
+        "comfyui",
+        "ltx-2.5",
+        "ltx",
+        "en",
+        "de",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "zh",
+        "it",
+        "pt",
+        "arxiv:2601.03233",
+        "license:other",
+        "region:us"
+      ]
+    },
+    {
+      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "summary": "text-generation model by ISTA-DASLab",
+      "recommendedTopic": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：433 / 139677",
+        "发布时间：2026-11-26",
+        "关键词：text-generation, gguf, gsq, rco, quantization"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "text-generation",
+        "gguf",
+        "gsq",
+        "rco",
+        "quantization",
+        "mixed-precision",
+        "ist-daslab",
+        "moe",
+        "inkling",
+        "text-generation",
+        "arxiv:2604.18556",
+        "arxiv:2605.00649",
+        "base_model:thinkingmachines/Inkling-2-Mini",
+        "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix",
+        "conversational"
+      ]
+    },
+    {
+      "title": "llamaindex/OCRia-nano-1",
+      "summary": "image-to-text model by llamaindex",
+      "recommendedTopic": "llamaindex/OCRia-nano-1 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：464 / 12632",
+        "发布时间：2026-11-27",
+        "关键词：image-to-text, liteparse, onnx, ocr, pdf"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "image-to-text",
+        "liteparse",
+        "onnx",
+        "ocr",
+        "pdf",
+        "markdown",
+        "document-parsing",
+        "tables",
+        "layout",
+        "cpu",
+        "parsebench",
+        "image-to-text",
+        "multilingual",
+        "license:other",
+        "region:us"
+      ]
+    },
+    {
+      "title": "baidu/ERNIE-5.5-Flash-Preview",
+      "summary": "text-generation model by baidu",
+      "recommendedTopic": "baidu/ERNIE-5.5-Flash-Preview 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：474 / 4711",
+        "发布时间：2026-11-24",
+        "关键词：text-generation, transformers, safetensors, ernie5_5_moe, text-generation"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "text-generation",
+        "transformers",
+        "safetensors",
+        "ernie5_5_moe",
+        "text-generation",
+        "ERNIE5.5",
+        "MoE",
+        "agent",
+        "en",
+        "zh",
+        "arxiv:2610.24766",
+        "arxiv:2610.17959",
+        "arxiv:2610.40577",
+        "base_model:baidu/ERNIE-5.5-Flash-Base",
+        "base_model:finetune:baidu/ERNIE-5.5-Flash-Base",
+        "license:apache-2.0",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "region:us"
+      ]
+    },
+    {
+      "title": "apple/DepthPro2",
+      "summary": "depth-estimation model by apple",
+      "recommendedTopic": "apple/DepthPro2 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：1432 / 0",
+        "发布时间：2026-11-20",
+        "关键词：depth-estimation, depth-pro-2, depth-estimation, metric-depth, monocular-depth"
+      ],
+      "breakdown": {
+        "commercialImpact": 13,
+        "heat": 30,
+        "freshness": 5,
+        "writability": 6
+      },
+      "tags": [
+        "depth-estimation",
+        "depth-pro-2",
+        "depth-estimation",
+        "metric-depth",
+        "monocular-depth",
+        "video-depth",
+        "arxiv:2611.26603",
+        "license:other",
+        "region:us"
+      ]
+    },
+    {
+      "title": "inclusionAI/Ling-3.2-air",
+      "summary": " model by inclusionAI",
+      "recommendedTopic": "inclusionAI/Ling-3.2-air 为什么值得关注？（模型能力变化与技术路线）",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "source": "Hugging Face",
+      "category": "模型与技术突破",
+      "score": 54,
+      "action": "观察",
+      "angle": "适合从模型能力变化、技术路线和产品化可能性角度切入",
+      "reason": "适合作为观察项：适合从模型能力变化、技术路线和产品化可能性角度切入，来源：Hugging Face。",
+      "evidence": [
+        "来源：Hugging Face",
+        "热度信号：371 / 3077",
+        "发布时间：2026-11-24",
+        "关键词：safetensors, bailing_moe_v3_vl, custom_code, license:mit, eval-results"
+      ],
+      "breakdown": {
+        "commercialImpact": 8,
+        "heat": 30,
+        "freshness": 10,
+        "writability": 6
+      },
+      "tags": [
+        "safetensors",
+        "bailing_moe_v3_vl",
+        "custom_code",
+        "license:mit",
+        "eval-results",
+        "fp8",
+        "region:us"
+      ]
+    },
+    {
+      "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+      "summary": "",
+      "recommendedTopic": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京值得关注的三个信号（行业场景、落地成本与业务价值）",
+      "url": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6",
+      "source": "InfoQ 中国",
+      "category": "企业落地与行业应用",
+      "score": 51,
+      "action": "观察",
+      "angle": "适合从行业场景、落地成本和业务价值角度切入",
+      "reason": "适合作为观察项：适合从行业场景、落地成本和业务价值角度切入，来源：InfoQ 中国。",
+      "evidence": [
+        "来源：InfoQ 中国",
+        "发布时间：+058883-02",
+        "关键词：infoq-cn, 大会快讯"
+      ],
+      "breakdown": {
+        "commercialImpact": 25,
+        "heat": 0,
+        "freshness": 20,
+        "writability": 6
+      },
+      "tags": [
+        "infoq-cn",
+        "大会快讯"
+      ]
+    },
+    {
+      "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
+      "summary": "AI 来了之后写代码的门槛一下子低了很多，我们真正缺的是全局思维不是记API。以前前端想写后端，得先啃 Java、Spring、数据库；现在跟 AI 说一句，接口几秒钟就写好了。",
+      "recommendedTopic": "前端转全栈别死记硬背，要学会后端看项目的思维值得关注的三个信号（用户入口、使用场景与产品体验）",
+      "url": "https://juejin.cn/post/7711308296166129698",
+      "source": "掘金",
+      "category": "AI 产品与用户入口",
+      "score": 51,
+      "action": "观察",
+      "angle": "适合从用户入口、使用场景和产品体验角度切入",
+      "reason": "适合作为观察项：适合从用户入口、使用场景和产品体验角度切入，来源：掘金。",
+      "evidence": [
+        "来源：掘金",
+        "热度信号：62 / 1891",
+        "发布时间：2026-11-30",
+        "关键词：juejin, 前端, 后端, AI编程"
+      ],
+      "breakdown": {
+        "commercialImpact": 9,
+        "heat": 12,
+        "freshness": 20,
+        "writability": 10
+      },
+      "tags": [
+        "juejin",
+        "前端",
+        "后端",
+        "AI编程"
+      ]
+    }
+  ],
+  "sourceStatuses": [
+    {
+      "id": "github-trending",
+      "label": "GitHub Trending HTML",
+      "state": "ok",
+      "fetchedCount": 16,
+      "acceptedCount": 16
+    },
+    {
+      "id": "hn",
+      "label": "Hacker News",
+      "state": "ok",
+      "fetchedCount": 92,
+      "acceptedCount": 30
+    },
+    {
+      "id": "product-hunt",
+      "label": "Product Hunt",
+      "state": "ok",
+      "fetchedCount": 20,
+      "acceptedCount": 17
+    },
+    {
+      "id": "arxiv",
+      "label": "ArXiv",
+      "state": "empty",
+      "fetchedCount": 50,
+      "acceptedCount": 0
+    },
+    {
+      "id": "hf",
+      "label": "Hugging Face",
+      "state": "ok",
+      "fetchedCount": 30,
+      "acceptedCount": 30
+    },
+    {
+      "id": "web-anthropic",
+      "label": "Anthropic (Claude)",
+      "state": "ok",
+      "fetchedCount": 504,
+      "acceptedCount": 1
+    },
+    {
+      "id": "web-openai",
+      "label": "OpenAI",
+      "state": "empty",
+      "fetchedCount": 1151,
+      "acceptedCount": 0
+    },
+    {
+      "id": "web-deepmind",
+      "label": "Google DeepMind",
+      "state": "empty",
+      "fetchedCount": 637,
+      "acceptedCount": 0
+    },
+    {
+      "id": "kr36",
+      "label": "36kr",
+      "state": "error",
+      "fetchedCount": 0,
+      "acceptedCount": 0,
+      "detail": "unexpected RSS response shape"
+    },
+    {
+      "id": "infoq-cn",
+      "label": "InfoQ 中国",
+      "state": "ok",
+      "fetchedCount": 50,
+      "acceptedCount": 30
+    },
+    {
+      "id": "gitee",
+      "label": "Gitee",
+      "state": "error",
+      "fetchedCount": 0,
+      "acceptedCount": 0,
+      "detail": "partial failure: ai: HTTP 401; llm: HTTP 401; 大模型: HTTP 401; agent: HTTP 401; rag: HTTP 401"
+    },
+    {
+      "id": "oschina",
+      "label": "开源中国",
+      "state": "ok",
+      "fetchedCount": 50,
+      "acceptedCount": 27
+    },
+    {
+      "id": "juejin",
+      "label": "掘金",
+      "state": "ok",
+      "fetchedCount": 10,
+      "acceptedCount": 10
+    }
+  ],
+  "notices": [
+    "ArXiv 暂无符合时间窗口的新论文；抓取成功。"
+  ],
+  "warnings": [
+    "36kr 获取失败；可检查网络或 RSS 源是否可用。",
+    "Gitee 获取失败；可检查 gitee.com API 是否可访问。"
+  ]
+}
